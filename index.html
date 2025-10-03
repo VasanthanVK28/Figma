@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designo Dashboard</title>
+  <link href="assets/styles/tailwind.min.css" rel="stylesheet">
+  <link href="assets/styles.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+</head>
+<body>
+  <div class="flex flex-col min-h-screen">
+    <!-- Top Navbar -->
+    <header class="bg-white shadow-md px-4 md:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+
+  <!-- Logo and Title + Search Box -->
+  <div class="flex items-center space-x-4">
+    <img src="assets/icons/Exclude.svg" alt="Designo Logo" class="w-8 h-8" />
+    <span class="space-medium">DESIGNO</span>
+
+    <!-- Orange Search Box -->
+    <!-- Wrapper to align search box right -->
+<div class="w-full flex justify-end px-6">
+  <div class="relative w-96 h-10 ml-20">
+    <!-- Search Input -->
+    <input
+      type="text"
+      placeholder="Search..." 
+      class="w-full h-full bg-white pl-10 pr-4 py-2 rounded-md border border-custom-orange focus:outline-none"
+    />
+    <!-- Search Icon -->
+    <img
+      src="assets/icons/MagnifyingGlass.svg"
+      alt="Search Icon"
+      class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5"/>
+  </div>
+</div>
+</div>
+
+  <!-- Frame 32 with Frame inside -->
+    <div class="relative w-7 h-7 ml-auto">
+      <img src="assets/icons/Rectangle 32.svg" alt="Outer Frame" class="absolute inset-0 w-full h-full z-0" />
+      <img src="assets/icons/Frame.svg" alt="Inner Frame" class="absolute inset-0 m-auto w-10 h-20 z-10" />
+    </div>
+
+  <!-- Frame 5518 with Harsh beside it -->
+  <div class="flex items-center space-x-2" id="frame-wrapper-2">
+    <div class="relative w-7 h-7">
+      <img src="assets/icons/Frame 5518.svg" alt="Outer Frame 2" class="absolute inset-0 w-full h-full z-0" />
+    </div>
+    <span class="text-gray-700 font-medium">Harsh</span>
+  </div>
+</header>
+
+    <div class="flex flex-1">
+      <!-- Sidebar -->
+      <aside class="bg-white shadow-md p-4 w-64 flex-shrink-0">
+
+
+  <nav class="space-y-4 text-gray-700">
+      <div class="flex items-center space-x-2 bg-custom-orange hover:bg-orange-600 text-white px-3 py-2 rounded-md">  
+      <img src="assets/icons/dashboard.svg" alt="Dashboard Icon" class="w-5 h-5 black-icon"/>
+      <a href="index.html" class="inter-medium text-white-900 hover:text-white">Dashboard</a>
+      </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/ClipboardText.svg" alt="Assignments Icon" class="w-7 h-7" />
+      <a href="assignment.html" class="inter-medium ">Assignments</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Calendar.svg" alt="Schedule Icon" class="w-7 h-7" />
+      <a href="calender.html" class="inter-medium">Schedule</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/record.svg" alt="Recordings Icon" class="w-7 h-7" />
+      <a href="records.html" class="inter-medium">Recordings</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Discuss.svg" alt="Discussions Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Discussions</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Resource.svg" alt="Resources Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Resources</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/NoteBlank.svg" alt="Notes Icon" class="w-7 h-7" />
+      <a href="notes.html" class="inter-medium ">Notes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/download.svg" alt="Downloads Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Downloads</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/class.svg" alt="class Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Classes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/course.svg" alt="Course Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Courses</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/settings.svg" alt="Settings Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Settings</a>
+    </div>
+  </nav>
+</aside>
+      <!-- Main Content -->
+      <main class="flex-1 p-8 space-y-6">
+        <!-- Greeting -->
+          
+        <div class="inter-medium2 text-lg md:text-xl">Hello Harsh</div>  
+        <div class="inter-medium-1 text-base md:text-lg">Let's learn something new today!</div>
+
+        <!-- Grid Layout -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+  <!-- Enrolled Courses -->
+  <div class="bg-white p-4 rounded-lg shadow w-full h-auto" id="card-enrolled">
+    <span class="inter-medium3">Recent Enrolled Courses</span>
+   <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full">
+  <!-- Icon and Title -->
+  <img src="assets/icons/pen.svg" alt="pen Icon" class="w-8 h-8 mb-2" />
+  <span class="inter-medium4 block mb-3">Product design Courses</span>
+
+  <!-- Progress Bar -->
+  <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+    <div class="bg-custom-orange h-2 w-full" style="width: 46.6%;"></div> 
+  </div>
+
+  <!-- Progress Text -->
+  <div class="text-sm text-right">
+    <span class="text-orange-500 font-medium">14</span>
+    <span class="text-gray-500">/30 classes</span>
+  </div>
+</div>
+  </div>
+
+  <!-- Resources Chart -->
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 h-[200px] w-full" id="card-resources">
+    <span class="inter-medium14">Your Resources</span>
+    <img src="assets/icons/pdf.svg" alt="Dashboard Icon" class="w-[64px] h-[20px]"/>
+    <img src="assets/icons/pdf-1.svg" alt="Dashboard Icon" class="w-[264px] h-[20px]"/>
+    <img src="assets/icons/png.svg" alt="Dashboard Icon" class="w-[64px] h-[20px]"/>
+    <img src="assets/icons/pdf-1.svg" alt="Dashboard Icon" class="w-[264px] h-[20px]"/>
+    <img src="assets/icons/figma.svg" alt="Dashboard Icon" class="w-[64px] h-[20px]"/>
+    <img src="assets/icons/pdf-1.svg" alt="Dashboard Icon" class="w-[264px] h-[20px]"/>
+  </div>
+
+  <!-- Hours Spent Chart -->
+  <div class="bg-white p-4 rounded-lg shadow w-[250px] h-[200px] border border-gray-300" id="card-hours">
+  <img src="assets/icons/cal-1.svg" alt="Hours Icon" class="w-80 h-44"/>
+</div>
+
+  <!-- Performance -->
+  <div class="bg-white p-4 rounded-lg shadow flex flex-col  h-[260px] w-full border border-gray-300 " id="card-performance">
+    <h3 class="inter-medium14">Hours Spent</h3>
+    <img src="assets/icons/Frame 23.svg" alt="Hours Icon" class="w-[320px] h-[480px] mx-auto" />
+  </div>
+
+  <!-- To Do List -->
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full" id="card-todo">
+    <h3 class="inter-medium14">Performance</h3>
+    <img src="assets/icons/Frame 28.svg" alt="Hours Icon" class="w-[270px] h-[200px] mx-auto" />
+  </div>
+
+  <!-- Recent Courses -->
+  <div class="bg-white p-4 rounded-lg shadow h-[260px] w-full border border-gray-300 " id="card-recent">
+    <h3 class="inter-medium3">To Do List</h3>
+    <div class="mb-2">
+  <div class="flex items-center text-gray-700 gap-2 poppins">
+    <img src="assets/icons/Rectangle 119.svg" alt="Hours Icon" class="w-[30px] h-[20px]" />
+    <span>Human Interaction Design</span>
+  </div>
+  <div class="poppins-reg">Tuesday, 30 June 2024</div>
+</div>
+
+<div>
+  <div class="flex items-center text-gray-700 gap-2 poppins">
+    <img src="assets/icons/Rectangle 119.svg" alt="Hours Icon" class="w-[30px] h-[20px]" />
+    <span>Design System Basics</span>
+  </div>
+  <div class="poppins-reg">Monday, 24 June 2024</div>
+</div>
+<div class="mb-2">
+  <div class="flex items-center text-gray-700 gap-2">
+    <!-- Checkbox with nested image and label -->
+    <div class="relative w-[30px] h-[20px]">
+      <!-- Base Checkbox Image -->
+      <img src="assets/icons/checkbox.svg" alt="Checkbox Icon" class="w-full h-full" />
+
+      <!-- Overlay Image -->
+      <img src="assets/icons/tick.svg" alt="Tick Icon" class="absolute top-1 left-2 w-[12px] h-[12px]" />
+
+      <!-- Overlay Label -->
+      <span class="absolute bottom-0 right-0 text-[8px] text-blue-600">✓</span>
+    </div>
+
+    <span class="poppins"><s>Introduction to UI</s></span>
+  </div>
+  <div class="poppins-reg">Friday, 10 June 2024</div>
+</div>
+
+<div>
+  <div class="flex items-center text-gray-700 gap-2">
+    <!-- Checkbox with nested image and label -->
+    <div class="relative w-[30px] h-[20px]">
+      <!-- Base Checkbox Image -->
+      <img src="assets/icons/checkbox.svg" alt="Checkbox Icon" class="w-full h-full" />
+
+      <!-- Overlay Image -->
+      <img src="assets/icons/tick.svg" alt="Tick Icon" class="absolute top-1 left-2 w-[12px] h-[12px]" />
+
+      <!-- Overlay Label -->
+      <span class="absolute bottom-0 right-0 text-[8px] text-blue-600">✓</span>
+    </div>
+
+    <span class="poppins"><s>Basics of Figma</s></span>
+  </div>
+  <div class="poppins-reg">Friday, 5 June 2024</div>
+</div>  </div>
+
+  <!-- Upcoming Lessons -->
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full" id="card-upcoming">
+    <div class="flex items-center justify-between mb-2">
+  <span class="inter-medium19">Recent Enrolled Classes</span>
+  <div class="flex items-center gap-1">
+    <span class="text-sm text-gray-600 font-bold">All</span>
+    <img src="assets/icons/Frame 1000001921.svg" alt="Arrow Icon" class="w-[26px] h-[26px]" />
+  </div>
+</div>
+    <div class="flex justify-between items-center mb-2">
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full">
+    <!-- Left Side: Image -->
+    <img src="assets/icons/Frame 1000001934.svg" alt="Course Icon" class="w-[50px] h-[50px] mr-4" />
+
+    <!-- Right Side: Content -->
+    <div>
+      <h4 class="inter-medium15-71">User Experience(UX) Design</h4>
+      <div class="text-sm text-gray-500"><img src="assets/icons/Frame 1000001861.svg" alt="Course Icon" class="w-full max-w-full h-auto" /></div>
+    </div>
+  </div>
+</div>
+    <div class="flex justify-between items-center mb-2">
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full">
+    <!-- Left Side: Image -->
+    <img src="assets/icons/Frame 1000001934.svg" alt="Course Icon" class="w-[50px] h-[50px] mr-4" />
+
+    <!-- Right Side: Content -->
+    <div>
+      <span class="inter-medium15-1">Visual Design and Branding</span>
+      <div class="text-sm text-gray-500"><img src="assets/icons/time.svg" alt="Course Icon" class="w-full max-w-full h-auto" /></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="bg-white p-4 rounded-lg shadow w-full">
+  <span class="inter-medium19">Upcoming Lessons</span>
+  <!-- UX Design Fundamentals Card -->
+<div class="flex justify-between items-center mb-2">
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full">
+    <!-- Left Side: Image + Content -->
+    <div class="flex items-start">
+      <img src="assets/icons/Graduation Cap.svg" alt="Course Icon" class="w-[50px] h-[50px] mr-4" />
+      <div>
+        <h4 class="inter-medium3">UX Design Fundamentals</h4>
+        <div class="text-sm text-gray-500">5.30pm</div>
+      </div>
+    </div>
+
+    <!-- Right Side: Dark Orange Button -->
+    <button class="bg-orange-600 text-white text-sm font-semibold px-4 py-2 rounded-md hover:bg-orange-700">
+      Join
+    </button>
+  </div>
+</div>
+
+<!-- Interaction Design Card -->
+<div class="flex justify-between items-center mb-2">
+  <div class="bg-white p-4 rounded-lg shadow border border-gray-300 w-full">
+    <!-- Left Side: Image + Content -->
+    <div class="flex items-start">
+      <img src="assets/icons/Vector.svg" alt="Course Icon" class="w-[50px] h-[50px] mr-4" />
+      <div>
+        <h4 class="inter-medium3">Interaction Design</h4>
+        <div class="text-sm text-gray-500">9.00pm</div>
+      </div>
+    </div>
+
+    <!-- Right Side: Light Orange Button -->
+    <button class="bg-orange-300 text-gray-800 text-sm font-semibold px-4 py-2 rounded-md hover:bg-orange-400">
+      Join
+    </button>
+  </div>
+</div>
+
+
+</div>
+</div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

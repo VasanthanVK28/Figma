@@ -1,0 +1,179 @@
+.space-medium {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: black;
+}
+.inter-bold{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 32px;
+    color: #000000;
+}
+.inter-medium {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color:#727272;
+}
+.inter-color{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 14px;
+    color: #211C37;
+}
+.inter-medium14 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color:#000000;
+}
+.inter-medium-1 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color:#727272;
+}
+.inter-20{
+    font-family: 'Inter', sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+    color: #85878D;
+}
+.inter-medium2 {           
+  font-family: 'Inter', sans-serif;
+  font-weight:bold;
+  font-size: 33px;
+  color:#000000;
+}
+.filter-16{
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+    font-size: 16px;
+    color:#F97316
+}
+.inter-bold16{
+    font-family: 'Inter', sans-serif;
+    font-weight:100;
+    font-size: 15px;
+    color: #727272;
+    align-items: center;
+}
+.inter-bold15{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    color: #727272;
+    align-items: center;
+}
+.inter-bold--15{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    color: #B6B6B6;
+}
+.inter-regular15{
+    font-family: 'Inter', sans-serif;
+    font-weight: 100;
+    font-size: 15px;
+    color:#000000;
+}
+.inter-medium3 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color:#000000;
+}
+.inter-medium19 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 19px;
+  color:#000000;
+}
+.int-reg{
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  font-size: 12.41px;
+  color: #727272;
+}
+.inter-medium4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color:#000000;
+}
+.inter-medium15-71{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 15.71;
+    color: #F97316;
+}
+.inter-medium15-1{
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 15.71;
+    color: #000000;
+}
+    .bg-custom-orange {
+    background-color: #F97316; /* Tailwind's orange-500 hex */
+    }
+.border-custom-orange {
+  border-color: #F97316;
+}
+.ml-custom {
+  margin-left: 30rem; /* 480px */
+}
+.poppins{
+    font-family: 'Poppins', sans-serif;
+    font-weight:200;
+    font-size: 14px;
+    color: #121212;
+}
+.poppins-reg{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+    font-size: 12.31;
+    color: #41475E;
+}
+.poppoins-orange{
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    color: #F97316;
+}
+.sora{
+    font-family: 'Sora', sans-serif;
+    font-weight: 100;
+    font-size: 14px;
+    color: #000000;
+}
+.button-1{
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 100;
+    background: #82ce89;
+    border-width: 10%;
+    align-items: center;
+}
+.sora-7{
+    font-family: 'Sora', sans-serif;
+    font-size: 8px;
+    font-weight: 100;
+    color: #000000;
+}
+
+
+.hover\:bg-custom-orange-dark:hover {
+  background-color: #ea580c; /* Tailwind's orange-600 */
+}
+
+.text-custom-orange {
+  color: #F97316;
+}
+
+.border-custom-orange {
+  border-color: #F97316;
+}
+.black-icon {
+  filter: brightness(0) saturate(100%);
+}

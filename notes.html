@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designo Dashboard</title>
+  <link href="assets/styles/tailwind.min.css" rel="stylesheet">
+  <link href="assets/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="flex flex-col min-h-screen">
+    <!-- Top Navbar -->
+    <header class="bg-white shadow-md px-6 py-4 flex items-center justify-between">
+  <!-- Logo and Title + Search Box -->
+  <div class="flex items-center space-x-4">
+    <img src="assets/icons/Exclude.svg" alt="Designo Logo" class="w-8 h-8" />
+    <span class="space-medium">DESIGNO</span>
+
+    <!-- Orange Search Box -->
+   <div class="w-full flex justify-end px-6">
+  <div class="relative w-full sm:w-72 md:w-96 ml-0 md:ml-20 h-10">
+
+    <!-- Search Input -->
+    <input
+      type="text"
+      placeholder="Search..."
+      class="w-full h-full bg-white pl-10 pr-4 py-2 rounded-md border border-custom-orange focus:outline-none"
+    />
+    <!-- Search Icon -->
+    <img
+      src="assets/icons/MagnifyingGlass.svg"
+      alt="Search Icon"
+      class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5"
+    />
+  </div>
+</div></div>
+
+  <!-- Frame 32 with Frame inside -->
+  <div class="relative w-7 h-7 ml-auto">
+    <img src="assets/icons/Rectangle 32.svg" alt="Outer Frame" class="absolute inset-0 w-full h-full z-0" />
+    <img src="assets/icons/Frame.svg" alt="Inner Frame" class="absolute inset-0 m-auto w-10 h-20 z-10" />
+  </div>
+
+  <!-- Frame 5518 with Harsh beside it -->
+  <div class="flex items-center space-x-2 translate-x-[-100px]" id="frame-wrapper-2">
+    <div class="relative w-7 h-7">
+      <img src="assets/icons/Frame 5518.svg" alt="Outer Frame 2" class="absolute inset-0 w-full h-full z-0" />
+    </div>
+    <span class="text-gray-700 font-medium">Harsh</span>
+  </div>
+</header>
+
+    <div class="flex flex-1">
+      <!-- Sidebar -->
+       <aside class="block w-64 bg-white shadow-md p-6">
+
+
+  <nav class="space-y-4 text-gray-700">
+      <div class="flex items-center space-x-2">
+      <img src="assets/icons/dashboard.svg" alt="Dashboard Icon" class="w-5 h-5 black-icon" />
+      <a href="index.html" class="inter-medium ">Dashboard</a>
+      </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/ClipboardText.svg" alt="Assignments Icon" class="w-7 h-7" />
+      <a href="assignment.html" class="inter-medium ">Assignments</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Calendar.svg" alt="Schedule Icon" class="w-7 h-7" />
+      <a href="calender.html" class="inter-medium ">Schedule</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/record.svg" alt="Recordings Icon" class="w-7 h-7" />
+      <a href="records.html" class="inter-medium">Recordings</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Discuss.svg" alt="Discussions Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium">Discussions</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Resource.svg" alt="Resources Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium">Resources</a>
+    </div>
+    <div class="flex items-center space-x-2 bg-custom-orange hover:bg-orange-600 text-white px-3 py-2 rounded-md">
+      <img src="assets/icons/NoteBlank.svg" alt="Notes Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium text-white hover:text-white ">Notes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/download.svg" alt="Downloads Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Downloads</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/class.svg" alt="class Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Classes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/course.svg" alt="Course Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Courses</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/settings.svg" alt="Settings Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Settings</a>
+    </div>
+  </nav>
+</aside>
+      <!-- Main Content -->
+      <main class="flex-1 p-4 sm:p-8 space-y-6">
+
+        <!-- Greeting -->
+        <div class="flex justify-between items-center mb-6">
+  <!-- Left: Heading -->
+  <div class="poppoins-orange">Notes</div>
+
+  <!-- Right: Buttons -->
+  <div class="flex flex-col sm:flex-row gap-2 sm:gap-4">
+
+    <!-- Sort By Button -->
+<button class="border border-custom-orange text-custom-orange px-4 py-2 rounded-md text-sm font-medium hover:bg-orange-50">
+  Sort By
+</button>
+
+<!-- Filter Button -->
+<button class="border border-custom-orange text-custom-orange px-4 py-2 rounded-md text-sm font-medium hover:bg-orange-50">
+  Filter
+</button>
+
+<!-- Add Notes Button -->
+<button class="bg-custom-orange text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-custom-orange-dark">
+  Add Notes
+</button>
+</div>
+</div>
+
+         
+        
+      <div class="p-6 bg-gray-50 min-h-screen">
+  <!-- Header Controls -->
+  
+  <!-- Notes Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+    <!-- Note Card -->
+    <div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Weekly</span>
+        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Product</span>
+      </div>
+      <span class="inter-medium14">Product Team Meeting</span>
+      <p class="int-reg">
+        This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/Display Picture.svg" class="w-5 h-5 rounded-full" />
+          <span>Floyd Miles</span>
+        </div>
+        <span>Mar 5 04:25</span>
+      </div>
+    </div>
+
+    <!-- Repeat similar cards with different tags, authors, and timestamps -->
+    <div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Monthly</span>
+        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Business</span>
+      </div>
+      <h3 class="inter-medium14">Product Team Meeting</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-2.svg" class="w-5 h-5 rounded-full" />
+          <span>Dianne Russell</span>
+        </div>
+        <span>Apr 11 18:30</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Personal</span>
+        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Business</span>
+      </div>
+      <h3 class="inter-medium14">HR Interview</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-3.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+
+    <!-- Add more cards as needed 4... -->
+     <div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Monthly</span>
+        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Product</span>
+      </div>
+      <h3 class="inter-medium14">Monthly Team Progress</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-4.svg" class="w-5 h-5 rounded-full" />
+          <span>Robert Foxx</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Monthly</span>
+        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Business</span>
+      </div>
+      <h3 class="inter-medium14">Product Team Meeting</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-5.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Personal</span>
+      </div>
+      <h3 class="inter-medium14">Document Images</h3>
+      <p class="int-reg">Report Document of Weekly Reoprts.</p>
+      <img src="assets/icons/Image.svg " alt="Discussions Icon" class="w-17 h-17" />
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-6.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Monthly</span>
+        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Product</span>
+      </div>
+      <h3 class="inter-medium14">Monthly Team Progress</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-7.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Monthly</span>
+        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Business</span>
+      </div>
+      <h3 class="inter-medium14">Product Team Meeting</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-5.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Personal</span>
+      </div>
+      <h3 class="inter-medium14">Document Images</h3>
+      <p class="int-reg">Report Document of Weekly Reoprts.</p>
+      <img src="assets/icons/Image.svg " alt="Discussions Icon" class="w-17 h-17" />
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-6.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Badge</span>
+        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Product</span>
+      </div>
+      <h3 class="inter-medium14">Weekly Team Progress</h3>
+      <p class="int-reg">This monthly progress agenda is following this items:
+                   <li class="int-reg">Introduction to Newest Product Plan</li> 
+               <li class="int-reg">Monthly Revenue updates for each</li></p>
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-2.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Business</span>
+      </div>
+      <h3 class="inter-medium14">Revenue Progress</h3>
+      <img src="assets/icons/i-1.svg " alt="Discussions Icon" class="w-17 h-17" />
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-3.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+<div class="bg-white rounded-lg shadow p-4 w-full">
+
+      <div class="flex gap-2 mb-2">
+        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Product</span>
+      </div>
+      <h3 class="inter-medium14">Monthly Products</h3>
+       <p class="int-reg">Report Document of Weekly Reoprts.</p>
+      <img src="assets/icons/i-2.svg " alt="Discussions Icon" class="w-17 h-17" />
+      <div class="flex justify-between items-center text-xs text-gray-500">
+        <div class="flex items-center gap-2">
+          <img src="assets/icons/ds-3.svg" class="w-5 h-5 rounded-full" />
+          <span>Annette Black</span>
+        </div>
+        <span>Jun 23 14:31</span>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

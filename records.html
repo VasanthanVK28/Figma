@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designo Dashboard</title>
+  <link href="assets/styles/tailwind.min.css" rel="stylesheet">
+  <link href="assets/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="flex flex-col min-h-screen">
+    <!-- Top Navbar -->
+    <header class="bg-white shadow-md px-6 py-4 flex items-center justify-between">
+  <!-- Logo and Title + Search Box -->
+  <div class="flex items-center space-x-4">
+    <img src="assets/icons/Exclude.svg" alt="Designo Logo" class="w-8 h-8" />
+    <span class="space-medium">DESIGNO</span>
+
+    <!-- Orange Search Box -->
+    <div class="w-full flex justify-end px-6">
+  <div class="relative w-full sm:w-72 md:w-96 ml-0 md:ml-20 h-10">
+
+    <!-- Search Input -->
+    <input
+      type="text"
+      placeholder="Search..."
+      class="w-full h-full bg-white pl-10 pr-4 py-2 rounded-md border border-custom-orange focus:outline-none text-sm sm:text-base"
+    />
+    <!-- Search Icon -->
+    <img
+      src="assets/icons/MagnifyingGlass.svg"
+      alt="Search Icon"
+      class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5"
+    />
+  </div>
+</div>
+</div>
+
+  <!-- Frame 32 with Frame inside -->
+  <div class="relative w-7 h-7 ml-auto">
+    <img src="assets/icons/Rectangle 32.svg" alt="Outer Frame" class="absolute inset-0 w-full h-full z-0" />
+    <img src="assets/icons/Frame.svg" alt="Inner Frame" class="absolute inset-0 m-auto w-10 h-20 z-10" />
+  </div>
+
+  <!-- Frame 5518 with Harsh beside it -->
+  <div class="flex items-center space-x-2 translate-x-[-100px]" id="frame-wrapper-2">
+    <div class="relative w-7 h-7">
+      <img src="assets/icons/Frame 5518.svg" alt="Outer Frame 2" class="absolute inset-0 w-full h-full z-0" />
+    </div>
+    <span class="text-gray-700 font-medium">Harsh</span>
+  </div>
+</header>
+
+    <div class="flex flex-1">
+      <!-- Sidebar -->
+       <aside class="block w-64 bg-white shadow-md p-6">
+
+  <nav class="space-y-4 text-gray-700">
+      <div class="flex items-center space-x-2">
+      <img src="assets/icons/dashboard.svg" alt="Dashboard Icon" class="w-5 h-5 black-icon" />
+      <a href="index.html" class="inter-medium ">Dashboard</a>
+      </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/ClipboardText.svg" alt="Assignments Icon" class="w-7 h-7" />
+      <a href="assignment.html" class="inter-medium ">Assignments</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Calendar.svg" alt="Schedule Icon" class="w-7 h-7" />
+      <a href="calender.html" class="inter-medium ">Schedule</a>
+    </div>
+    <div class="flex items-center space-x-2 bg-custom-orange hover:bg-orange-600 text-white px-3 py-2 rounded-md">
+      <img src="assets/icons/record.svg" alt="Recordings Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium text-white hover:text-white ">Recordings</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Discuss.svg" alt="Discussions Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Discussions</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/Resource.svg" alt="Resources Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Resources</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/NoteBlank.svg" alt="Notes Icon" class="w-7 h-7" />
+      <a href="notes.html" class="inter-medium ">Notes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/download.svg" alt="Downloads Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Downloads</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/class.svg" alt="class Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Classes</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/course.svg" alt="Course Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Courses</a>
+    </div>
+    <div class="flex items-center space-x-2">
+      <img src="assets/icons/settings.svg" alt="Settings Icon" class="w-7 h-7" />
+      <a href="#" class="inter-medium ">Settings</a>
+    </div>
+  </nav>
+</aside>
+      <!-- Main Content -->
+      <main class="flex-1 p-8 space-y-6">
+        <!-- Greeting -->
+        <!-- Grid Layout -->
+         <div class="p-6 bg-gray-50 min-h-screen">
+  <!-- Header -->
+  <div class="flex justify-between items-center mb-6">
+    <div>
+      <h2 class="inter-bold">Class Recordings</h2>
+      <p class="inter-20">Access and review past class sessions</p>
+    </div>
+    <div class="flex items-center gap-2 text-sm text-gray-500">
+      <img src="assets/icons/filter-search.svg"/>
+      <span><span class="text-orange-500">Filter by</span> <span class="filter-16">dates</span> | <span class="filter-16">course</span></span>
+    </div>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-8">
+
+    <!-- Card 1 -->
+     <div class="bg-white rounded-lg shadow p-4 w-full">
+
+
+  <!-- Image -->
+  <img src="assets/icons/one.svg" alt="Color Styles" class="w-full h-[120px] object-cover rounded-md mb-3" />
+
+  <!-- Title -->
+  <div class="mb-2">
+    <h6 class="inter-color">Color Styles – 02</h6>
+  </div>
+
+  <!-- Duration -->
+  <div class="sora-7">Duration: 1.30 hrs • Lessons: 2</div>
+
+  <!-- Buttons -->
+  <div class="flex gap-2">
+    <button class="bg-custom-orange text-white text-xs sm:text-sm px-3 sm:px-4 py-1 rounded hover:bg-custom-orange-dark">Watch Now</button>
+
+    <button class="border border-orange-500 text-orange-500 text-sm px-4 py-1 rounded hover:bg-orange-50">Download</button>
+  </div>
+</div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-lg shadow p-4 w-full sm:w-[250px] md:w-[300px]">
+
+  <!-- Image -->
+  <img src="assets/icons/two.svg" alt="Color Styles" class="w-full h-[120px] object-cover rounded-md mb-3" />
+
+  <!-- Title -->
+  <div class="mb-2">
+    <h6 class="inter-color">Design Thinking</h6>
+  </div>
+
+  <!-- Duration -->
+  <div class="sora-7">Duration: 1.30 hrs • Lessons: 2</div>
+
+  <!-- Buttons -->
+  <div class="flex gap-2">
+    <button class="bg-custom-orange text-white text-sm px-4 py-1 rounded hover:bg-custom-orange-dark">Watch Now</button>
+    <button class="border border-orange-500 text-orange-500 text-sm px-4 py-1 rounded hover:bg-orange-50">Download</button>
+  </div>
+</div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-lg shadow p-4 w-full sm:w-[250px] md:w-[300px]">
+
+  <!-- Image -->
+  <img src="assets/icons/three.svg" alt="Color Styles" class="w-full min-w-full h-[120px] object-cover rounded-md mb-3" />
+
+  <!-- Title -->
+  <div class="mb-2">
+    <h6 class="inter-color">Visual Design Breifs</h6>
+  </div>
+
+  <!-- Duration -->
+  <div class="sora-7">Duration: 1.30 hrs • Lessons: 2</div>
+
+  <!-- Buttons -->
+  <div class="flex gap-2">
+    <button class="bg-custom-orange text-white text-sm px-4 py-1 rounded hover:bg-custom-orange-dark">Watch Now</button>
+    <button class="border border-orange-500 text-orange-500 text-sm px-4 py-1 rounded hover:bg-orange-50">Download</button>
+  </div>
+</div>
+
+    <!-- Card 4 -->
+     <div class="bg-white rounded-lg shadow p-4 w-full sm:w-[250px] md:w-[300px]">
+
+  <!-- Image -->
+  <img src="assets/icons/four.svg" alt="Color Styles" class="w-full h-[120px] object-cover rounded-md mb-3" />
+
+  <!-- Title -->
+  <div class="mb-2">
+    <h6 class="inter-color">Curisoty for Terminology</h6>
+  </div>
+
+  <!-- Duration -->
+  <div class="sora-7">Duration: 1.30 hrs • Lessons: 2</div>
+
+  <!-- Buttons -->
+  <div class="flex gap-2">
+    <button class="bg-custom-orange text-white text-sm px-4 py-1 rounded hover:bg-custom-orange-dark">Watch Now</button>
+    <button class="border border-orange-500 text-orange-500 text-sm px-4 py-1 rounded hover:bg-orange-50">Download</button>
+  </div>
+</div>
+
+    <!-- Card 5 -->
+     <div class="bg-white rounded-lg shadow p-4 w-full sm:w-[250px] md:w-[300px]">
+
+  <!-- Image -->
+  <img src="assets/icons/one.svg" alt="Color Styles" class="w-full h-[120px] object-cover rounded-md mb-3" />
+
+  <!-- Title -->
+  <div class="mb-2">
+    <h6 class="inter-color">Color Styles – 01</h6>
+  </div>
+
+  <!-- Duration -->
+  <div class="sora-7">Duration: 1.30 hrs • Lessons: 2</div>
+
+  <!-- Buttons -->
+  <div class="flex gap-2">
+    <button class="bg-custom-orange text-white text-sm px-4 py-1 rounded hover:bg-custom-orange-dark">Watch Now</button>
+    <button class="border border-orange-500 text-orange-500 text-sm px-4 py-1 rounded hover:bg-orange-50">Download</button>
+  </div>
+</div>
+
+    <!-- Card 6 -->
+   
+  </div>
+
+  <!-- Pagination -->
+  <div class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-600">
+
+    <div class="flex items-center gap-2">
+      <label for="show" class="text-gray-700">Show</label>
+      <select id="show" class="border rounded px-2 py-1">
+        <option>2</option>
+        <option>4</option>
+        <option selected>6</option>
+      </select>
+      <span>rows</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <button class="px-2 py-1 border rounded hover:bg-gray-100">&lt;</button>
+      <span class="px-3 py-1 bg-orange-500 text-white rounded">1</span>
+      <button class="px-2 py-1 border rounded hover:bg-gray-100">&gt;</button>
+    </div>
+  </div>
+</div>
+        
+      </main>
+    </div>
+  </div>
+</body>
+</html>
